@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="700.0" minWidth="1000.0" prefHeight="566.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.piedrapapeltijera.HelloController">
+   <children>
+      <Label fx:id="resultado" layoutX="105.0" layoutY="342.0" text="." AnchorPane.leftAnchor="105.0">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="imagenOponente" fitHeight="200.0" fitWidth="200.0" layoutX="400.0" layoutY="52.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="400.0" AnchorPane.rightAnchor="400.0" AnchorPane.topAnchor="100.0">
+         <image>
+            <Image url="@images/pregunta.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="botonPiedra" contentDisplay="TOP" layoutX="110.0" layoutY="513.0" minHeight="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#seleccionarPiedra" text="Piedra" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="100.0">
+         <graphic>
+            <ImageView fx:id="imagenPiedra" fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/piedra.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="botonPapel" contentDisplay="TOP" layoutX="384.0" layoutY="397.0" minHeight="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#seleccionarPapel" text="Papel" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="400.0" AnchorPane.rightAnchor="400.0">
+         <graphic>
+            <ImageView fx:id="imagenPapel" fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/papel.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="botonTijera" contentDisplay="TOP" layoutX="628.0" layoutY="400.0" minHeight="200.0" minWidth="200.0" mnemonicParsing="false" onAction="#seleccionarTijera" text="Tijera" AnchorPane.bottomAnchor="100.0" AnchorPane.rightAnchor="100.0">
+         <graphic>
+            <ImageView fx:id="imagenTijera" fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/tijera.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="guardar" layoutX="774.0" layoutY="100.0" mnemonicParsing="false" onAction="#guardarResultado" text="Guardar y Reiniciar" />
+      <Button fx:id="resultados" layoutX="784.0" layoutY="144.0" mnemonicParsing="false" onAction="#cargarResultados" text="Ver Resultados" />
+   </children>
+</AnchorPane>
