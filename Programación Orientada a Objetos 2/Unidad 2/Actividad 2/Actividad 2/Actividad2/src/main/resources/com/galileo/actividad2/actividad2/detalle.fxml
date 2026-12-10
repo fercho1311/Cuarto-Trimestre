@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="245.0" prefWidth="602.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.galileo.actividad2.actividad2.controladores.DetalleControlador">
+   <children>
+      <TextField fx:id="campoCarnet" layoutX="39.0" layoutY="61.0" prefHeight="25.0" prefWidth="235.0" />
+      <TextField fx:id="campoNombre" layoutX="335.0" layoutY="61.0" prefHeight="25.0" prefWidth="235.0" />
+      <TextField fx:id="campoGrado" layoutX="39.0" layoutY="159.0" prefHeight="25.0" prefWidth="235.0" />
+      <TextField fx:id="campoAsistencia" layoutX="335.0" layoutY="159.0" prefHeight="25.0" prefWidth="235.0" />
+      <Label layoutX="39.0" layoutY="37.0" text="Carnet" />
+      <Label layoutX="335.0" layoutY="37.0" text="Nombre" />
+      <Label layoutX="39.0" layoutY="136.0" text="Grado" />
+      <Label layoutX="335.0" layoutY="136.0" text="Asistencia" />
+   </children>
+</AnchorPane>

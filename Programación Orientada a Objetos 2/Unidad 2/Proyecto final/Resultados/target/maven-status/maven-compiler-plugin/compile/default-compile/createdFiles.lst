@@ -1,0 +1,8 @@
+com\galileo\resultados\Launcher.class
+com\galileo\resultados\modelos\Respuesta.class
+com\galileo\resultados\ResultadosApplication.class
+com\galileo\resultados\modelos\Encuesta.class
+module-info.class
+com\galileo\resultados\modelos\ResultadoPregunta.class
+com\galileo\resultados\controladores\ComentariosControlador.class
+com\galileo\resultados\controladores\ResultadosControlador.class

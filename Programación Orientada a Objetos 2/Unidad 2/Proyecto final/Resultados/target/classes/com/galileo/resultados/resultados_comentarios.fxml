@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.galileo.resultados.controladores.ComentariosControlador">
+
+    <children>
+
+        <Label alignment="CENTER" layoutX="0.0" layoutY="15.0" prefWidth="600.0" text="Comentarios de las encuestas">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="20.0" layoutY="65.0" text="Lista de comentarios" />
+        <Label layoutX="225.0" layoutY="65.0" text="Detalle del comentario" />
+        <ListView fx:id="listaComentarios" layoutX="20.0" layoutY="90.0" prefHeight="285.0" prefWidth="195.0" />
+
+        <TextArea fx:id="detalleComentario" editable="false" layoutX="225.0" layoutY="90.0" prefHeight="285.0" prefWidth="355.0" promptText="Seleccione un comentario para visualizarlo" wrapText="true" />
+    </children>
+</AnchorPane>
