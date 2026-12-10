@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label alignment="CENTER" layoutX="190.0" layoutY="14.0" text="Mis cursos retirados" textAlignment="CENTER">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Button layoutX="470.0" layoutY="347.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="100.0" text="Regresar" />
+      <TableView fx:id="tableCursosAsignados" layoutX="14.0" layoutY="122.0" prefHeight="200.0" prefWidth="570.0">
+        <columns>
+          <TableColumn fx:id="columnCodigo" prefWidth="75.0" text="Codigo" />
+          <TableColumn fx:id="columnCurso" prefWidth="75.0" text="Curso" />
+            <TableColumn fx:id="columnHorario" prefWidth="75.0" text="Horario" />
+            <TableColumn fx:id="columnProfesor" prefWidth="75.0" text="Profesor" />
+            <TableColumn fx:id="columnDescripcion" prefWidth="210.0" text="Descripcion" />
+            <TableColumn fx:id="columnCreditos" prefWidth="60.0" text="Creditos" />
+        </columns>
+      </TableView>
+      <Label layoutX="14.0" layoutY="77.0" text="Este es el listado de sus cursos retirados, no podrá volver a asignarse a estos." textFill="RED">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
