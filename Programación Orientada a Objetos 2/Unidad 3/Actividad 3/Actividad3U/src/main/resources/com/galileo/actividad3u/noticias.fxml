@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.galileo.actividad3u.controladores.NoticiasControlador"
+            prefWidth="950.0" prefHeight="600.0">
+
+    <top>
+        <VBox spacing="5.0" style="-fx-background-color: #26364A;">
+            <padding>
+                <Insets top="18" right="22" bottom="18" left="22"/>
+            </padding>
+            <Label text="NOTICIAS"
+                   style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+            <Label text="Mantente informado"
+                   style="-fx-font-size: 13px; -fx-text-fill: #DCE4EC;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="0">
+
+            <!-- Panel izquierdo: lista de noticias -->
+            <VBox prefWidth="300.0" spacing="12.0"
+                  style="-fx-background-color: #F1F4F8;">
+                <padding>
+                    <Insets top="18" right="15" bottom="18" left="15"/>
+                </padding>
+
+                <Label text="Noticias disponibles"
+                       style="-fx-font-size: 17px; -fx-font-weight: bold;"/>
+
+                <ListView fx:id="listaNoticias"
+                          VBox.vgrow="ALWAYS"
+                          style="-fx-background-radius: 5;"/>
+
+                <Button fx:id="botonMostrarFavoritos"
+                        text="Mostrar Favoritos"
+                        onAction="#mostrarFavoritos"
+                        maxWidth="Infinity"
+                        style="-fx-background-color: #34495E; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+            </VBox>
+
+            <Separator orientation="VERTICAL"/>
+
+            <!-- Panel derecho: detalle de noticia -->
+            <VBox spacing="13.0" HBox.hgrow="ALWAYS">
+                <padding>
+                    <Insets top="25" right="28" bottom="25" left="28"/>
+                </padding>
+
+                <Label text="Detalle de la noticia"
+                       style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+                <Separator/>
+
+                <Label text="Título"
+                       style="-fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #64748B;"/>
+
+                <Label fx:id="tituloNoticia"
+                       text="Selecciona una noticia de la lista"
+                       wrapText="true"
+                       style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+                <HBox spacing="25">
+                    <VBox spacing="5">
+                        <Label text="Autor"
+                               style="-fx-font-weight: bold; -fx-text-fill: #64748B;"/>
+                        <Label fx:id="autorNoticia" text="-"/>
+                    </VBox>
+
+                    <VBox spacing="5">
+                        <Label text="Fecha"
+                               style="-fx-font-weight: bold; -fx-text-fill: #64748B;"/>
+                        <Label fx:id="fechaNoticia" text="-"/>
+                    </VBox>
+                </HBox>
+
+                <VBox spacing="5">
+                    <Label text="Tema"
+                           style="-fx-font-weight: bold; -fx-text-fill: #64748B;"/>
+                    <Label fx:id="temaNoticia" text="-"/>
+                </VBox>
+
+                <Separator/>
+
+                <Label text="Contenido"
+                       style="-fx-font-size: 15px; -fx-font-weight: bold;"/>
+
+                <TextArea fx:id="contenidoNoticia"
+                          editable="false"
+                          wrapText="true"
+                          VBox.vgrow="ALWAYS"
+                          promptText="Aquí aparecerá el contenido de la noticia..."
+                          style="-fx-font-size: 14px;"/>
+
+                <Button fx:id="botonFavorito"
+                        text="Marcar como Favorito"
+                        onAction="#marcarFavorito"
+                        maxWidth="Infinity"
+                        disable="true"
+                        style="-fx-background-color: #D97706; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+            </VBox>
+        </HBox>
+    </center>
+
+</BorderPane>
